@@ -1,0 +1,18 @@
+{
+  "name": "opencaptionfixer",
+  "version": "1.0.0",
+  "description": "OpenCaptionFixer: Fix broken SRT: overlaps, long lines, fast reading speed, plus readability report. In simple words: paste messy SRT and download a corrected, readable caption file. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "srt fixer",
+    "caption readability",
+    "subtitle overlap fix",
+    "cps checker"
+  ]
+}

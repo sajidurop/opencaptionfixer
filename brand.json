@@ -1,0 +1,12 @@
+{
+  "name": "OpenCaptionFixer",
+  "slug": "opencaptionfixer",
+  "tagline": "Fix broken SRT: overlaps, long lines, fast reading speed, plus readability report.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "related_page": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "primary": "#dc2626",
+  "accent": "#fee2e2",
+  "initials": "OC"
+}
